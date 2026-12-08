@@ -10,6 +10,12 @@ I help companies set technology direction, put AI into production and run cloud 
 - Cloud architecture and cost control on AWS, Azure and GCP
 - Procurement, invoicing and data pipeline platforms
 
-Most client work lives in private repositories. The pinned projects below are public examples.
+**Open work**
 
-[LinkedIn](https://www.linkedin.com/in/eliasdanphiri/)
+- [The Physics Approach to AI, ML, and Workflow Automation](https://github.com/eliasdphiri/physics-of-ai): an open-source book explaining modern AI from first principles of physics
+- [AWS cost calculator for startups](https://github.com/eliasdphiri/aws-cost-calculator): cost estimates that model how spend really scales
+- [AI customer support agent](https://github.com/eliasdphiri/ai-support-agent): architecture and write-up of a production support agent
+
+Most client work lives in private repositories.
+
+[Website](https://eliasdanphiri-site.web.app) · [LinkedIn](https://www.linkedin.com/in/eliasdanphiri/)
