@@ -1,16 +1,15 @@
-## Hi there 👋
+### Elias Dan Phiri
 
-<!--
-**eliasdphiri/eliasdphiri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Fractional CTO and cloud & AI consultant. 15+ years in enterprise IT.
 
-Here are some ideas to get you started:
+I help companies set technology direction, put AI into production and run cloud infrastructure that costs less and fails less. Most of my work is built for hard conditions: thin bandwidth, unstable power and tight budgets.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I work on**
+
+- AI agents and automation in production
+- Cloud architecture and cost control on AWS, Azure and GCP
+- Procurement, invoicing and data pipeline platforms
+
+Most client work lives in private repositories. The pinned projects below are public examples.
+
+[LinkedIn](https://www.linkedin.com/in/eliasdanphiri/)
