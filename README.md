@@ -13,8 +13,9 @@ I help companies set technology direction, put AI into production and run cloud 
 **Open work**
 
 - [The Physics Approach to AI, ML, and Workflow Automation](https://github.com/eliasdphiri/physics-of-ai): an open-source book explaining modern AI from first principles of physics
-- [AWS cost calculator for startups](https://github.com/eliasdphiri/aws-cost-calculator): cost estimates that model how spend really scales
-- [AI customer support agent](https://github.com/eliasdphiri/ai-support-agent): architecture and write-up of a production support agent
+- [AWS cost calculator for startups](https://github.com/eliasdphiri/aws-cost-calculator): cost estimates that model how spend really scales, with every rate checked against the AWS price lists ([live tool](https://aws-cost-calculator-seven.vercel.app))
+- [AI customer support agent](https://github.com/eliasdphiri/ai-support-agent): a FastAPI service that classifies support tickets with an LLM, replies when confident and escalates to a person when not, with metrics, dashboards and tests that run on every push
+- [Multithreaded web crawler in C++](https://github.com/eliasdphiri/Multithreaded-Web-Scraper): obeys robots.txt, rate limits itself and is tested under ThreadSanitizer
 
 Most client work lives in private repositories.
 
